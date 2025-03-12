@@ -1,1 +1,2 @@
 - Add checkbox detection
+- Improve label-value pairing

@@ -1,3 +1,4 @@
 - Add checkbox detection
 - Improve label-value pairing
 - Add signature region identification
+- Fix bounding box for rotated pages
